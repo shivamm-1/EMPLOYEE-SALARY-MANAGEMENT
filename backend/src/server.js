@@ -13,13 +13,6 @@ app.use(
     //origin: "http://localhost:5173",
   }),
 );
-// app.get('/',(req,res)=>{
-//     res.status(200).json("Hello")
-//     console.log('Hello')
-// })
-// app.listen(port,() =>{
-//     console.log(`http://localhost:${port}`)
-// })
 
 app.use(express.json());
 app.use("/salary", salaryRoutes);
