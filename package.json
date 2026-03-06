@@ -1,0 +1,14 @@
+{
+  "name": "esm",
+  "version": "1.0.0",
+  "description": "> A modern salary management dashboard built with the MERN stack (MongoDB, Express, React, Node). Track employee salary records, compute net pay, and manage salary status with an easy-to-use interface.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
