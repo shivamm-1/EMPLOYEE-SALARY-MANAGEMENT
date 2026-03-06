@@ -11,8 +11,6 @@ const CreatePage = () => {
   const [basic_salary, setBasic_salary] = useState("");
   const [allowances, setAllowances] = useState("");
   const [deductions, setDeductions] = useState("");
-  // net salary will be derived from the other values
-
   const [month, setMonth] = useState("");
   const [status, setStatus] = useState("");
   const [loading, setLoading] = useState(false);
@@ -20,7 +18,7 @@ const CreatePage = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    // compute net salary before sending
+    
     const net_salary =
       Number(basic_salary || 0) +
       Number(allowances || 0) -
@@ -140,7 +138,6 @@ const CreatePage = () => {
                   />
                 </div>
 
-                {/* show computed net salary read-only for user feedback */}
                 <div className="form-control mb-4">
                   <label className="label">
                     <span className="label-text">Net Salary</span>
