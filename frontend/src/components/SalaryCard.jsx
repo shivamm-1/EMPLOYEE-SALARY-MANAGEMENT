@@ -119,14 +119,6 @@ const SalaryCard = ({ salary, setSalary }) => {
               </div>
             </div>
           </div>
-          <div></div>
-          <div></div>
-          <div></div>
-          <div></div>
-          <div></div>
-          <div></div>
-          <div></div>
-          <div></div>
         </div>
       </Link>
 
